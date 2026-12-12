@@ -1,0 +1,96 @@
+extract_inventory: pinned postfiatd 0085a1ff885d6a446369cf73a4430f75af22be55
+file include/xrpl/protocol/HashPrefix.h bytes=3556 lines=106 sha256=d4871691961216f1801ebf4fce0047b68fdd08796e58151aeffb3d1cdfdae4b3
+file include/xrpl/protocol/digest.h bytes=6426 lines=250 sha256=346e5b9a04fef7dc248f96e05e239cd7bedbfa8add109a4d20d3a5840220f098
+file src/xrpld/shamap/SHAMap.h bytes=21867 lines=770 sha256=d6ea62c662ec0493b797d923bb49fa8f6fa7056cd9e9eb96b3fac001f55848e6
+file src/xrpld/shamap/SHAMapTreeNode.h bytes=6162 lines=195 sha256=d28279edce1502c20a26fa615aa3611f7e3e01558ec27b70979bfdd490b8555e
+file src/xrpld/shamap/SHAMapInnerNode.h bytes=6073 lines=226 sha256=d21c57491da951fdff366ebd85c1800c32bf8e1a906a13e41fab9837970437bb
+file src/xrpld/shamap/SHAMapLeafNode.h bytes=2460 lines=83 sha256=9c6f9ace8bcbd23ebd0c71546b4d5b8a74758115ed1b70390b4e9c3bd5e8e158
+file src/xrpld/shamap/SHAMapAccountStateLeafNode.h bytes=2855 lines=93 sha256=08447e943f17eaa51b4c68a9872b2fb962e1d83358432195e15857dd620ab7fb
+file src/xrpld/shamap/SHAMapTxLeafNode.h bytes=2736 lines=89 sha256=0c6f4c75df775f80dc049c27839204cccc92a2e7459eb19b07d9a6c6a68e6ab4
+file src/xrpld/shamap/SHAMapTxPlusMetaLeafNode.h bytes=2860 lines=93 sha256=ecf796cc2607f9941a2ba964787eb4bd3b643453e84544c6c0d09fc1b06ab851
+file src/xrpld/shamap/SHAMapItem.h bytes=6195 lines=192 sha256=4329cbc338ade31f31a00942e336d9674f46e2b0364cd72a7e2bc04182f6f7d2
+file src/xrpld/shamap/SHAMapNodeID.h bytes=4241 lines=163 sha256=59415479d3befefc3bdfe1abe6b495516cf948f25da266677f0ebe316fdc9078
+file src/xrpld/shamap/SHAMapSyncFilter.h bytes=1882 lines=54 sha256=83705b3725dfb0a9222df576fd46f3101ab09f820e9aee79593765a5e751611b
+file src/xrpld/shamap/SHAMapMissingNode.h bytes=2348 lines=75 sha256=a756e61714d868bd0f0dc90a7afb9e7d7622124d24a147bd480790441516204f
+file src/xrpld/shamap/SHAMapAddNode.h bytes=3606 lines=185 sha256=d6af84105e768fb281a3c7416ce6fac49337454e6bf765540c240cd98cf15885
+file src/xrpld/shamap/detail/SHAMap.cpp bytes=36101 lines=1263 sha256=8c3c910419a5ffade85bad6eb91ed2694c4e33717f727dc113c8d1778686516c
+file src/xrpld/shamap/detail/SHAMapInnerNode.cpp bytes=14564 lines=486 sha256=0596ca73963d368a182d777a454090dd67801b17fc12b08c4c01f4c85db22f4b
+file src/xrpld/shamap/detail/SHAMapLeafNode.cpp bytes=3099 lines=100 sha256=77ae8ed804a685bd765d18fed0c1d6d29590b6fead85a21d90ca270715df7d3a
+file src/xrpld/shamap/detail/SHAMapTreeNode.cpp bytes=5774 lines=187 sha256=11763431fae68cfa2e062c4c08bd81eda26370591c27454431bb7c113394b596
+file src/xrpld/shamap/detail/SHAMapNodeID.cpp bytes=5826 lines=175 sha256=96617e035840ae8e1e5ade0212f3de895e18ab6a6a09b26d6f374227bcc7832f
+file src/xrpld/shamap/detail/SHAMapSync.cpp bytes=28155 lines=907 sha256=e82dcf87b76c3a03b9aa84c30dd497a547300a510ea3a5b34e5fe42178641a50
+file src/xrpld/shamap/detail/SHAMapDelta.cpp bytes=13858 lines=389 sha256=bfaebd3e14c5d1329482f76983bf5cc1553d486e2163d44049d0a46a91abd693
+file src/xrpld/app/ledger/Ledger.cpp bytes=33022 lines=1166 sha256=8c56833ab46470050f355c06efec642ed4054209ffcb63084aca9da734f82516
+file src/xrpld/app/ledger/detail/InboundLedger.cpp bytes=38190 lines=1356 sha256=bed5f8eece16ae34ded38d3c1dd09019b76ef9703be7b14441efb27d71c08f07
+file src/xrpld/app/ledger/detail/LedgerMaster.cpp bytes=70382 lines=2285 sha256=eff20a953d6b6fafe7ca44a2999a4c90c5ef62eea82e43baed8ba3e959da5ef1
+file src/xrpld/app/ledger/detail/LedgerReplayMsgHandler.cpp bytes=11859 lines=346 sha256=6c8f72cfcb08d12bfadc60a8d86f23b1ea5b2d6fd8fc758a35235ae6d96dec5a
+file src/xrpld/app/ledger/AccountStateSF.cpp bytes=1517 lines=42 sha256=2dc85ca8ffdef25c4d4ff73c48e44be580816bcac21d45c6095263e820ad524b
+file src/xrpld/app/ledger/TransactionStateSF.cpp bytes=1692 lines=49 sha256=a6b660ec0a1e3602dc41631bb4b303f25553c3099d5176ed13e5dc0a10147568
+file src/xrpld/overlay/detail/PeerImp.cpp bytes=116691 lines=3707 sha256=8de044c6d04ad1a88729a7e5b2ff994e92335ac357c9d80aaf905c2051e73c8b
+file src/xrpld/overlay/detail/Tuning.h bytes=2355 lines=71 sha256=1dd9a0dbbf723450f3907976384b323e72944e214caebbf9b49abb162749cb1c
+file src/test/shamap/SHAMap_test.cpp bytes=18097 lines=476 sha256=25531070b6a5710419e77fee2e90d4476bb4e9effde7de39b28f7fcb0ac4cb1a
+file src/test/shamap/SHAMapSync_test.cpp bytes=6075 lines=194 sha256=c442e6410e6c01b1b2ffc3a6003c22cd99532618777f1da22784a8a751d65a3f
+file src/test/shamap/FetchPack_test.cpp bytes=5798 lines=177 sha256=308a09b4ad2aa0018ec6e73cfb8511cbc9a175a29821e522abe9a73a8783c086
+symbol make_hash_prefix include/xrpl/protocol/HashPrefix.h#L32
+symbol HashPrefix::txNode SND include/xrpl/protocol/HashPrefix.h#L60
+symbol HashPrefix::leafNode MLN include/xrpl/protocol/HashPrefix.h#L63
+symbol HashPrefix::innerNode MIN include/xrpl/protocol/HashPrefix.h#L66
+symbol HashPrefix::transactionID TXN include/xrpl/protocol/HashPrefix.h#L57
+symbol sha512_half_hasher big-endian include/xrpl/protocol/digest.h#L171
+symbol sha512Half() include/xrpl/protocol/digest.h#L224
+symbol wire type constants src/xrpld/shamap/SHAMapTreeNode.h#L38
+symbol SHAMapNodeType enum src/xrpld/shamap/SHAMapTreeNode.h#L44
+symbol branchFactor = 16 src/xrpld/shamap/SHAMapInnerNode.h#L40
+symbol leafDepth = 64 src/xrpld/shamap/SHAMap.h#L123
+symbol SHAMapState enum src/xrpld/shamap/SHAMap.h#L49
+symbol getProofPath declaration src/xrpld/shamap/SHAMap.h#L299
+symbol verifyProofPath declaration src/xrpld/shamap/SHAMap.h#L309
+symbol getMissingNodes declaration src/xrpld/shamap/SHAMap.h#L283
+symbol state leaf updateHash src/xrpld/shamap/SHAMapAccountStateLeafNode.h#L71
+symbol tx leaf updateHash src/xrpld/shamap/SHAMapTxLeafNode.h#L69
+symbol tx+meta leaf updateHash src/xrpld/shamap/SHAMapTxPlusMetaLeafNode.h#L71
+symbol inner updateHash src/xrpld/shamap/detail/SHAMapInnerNode.cpp#L202
+symbol inner serializeForWire compressed threshold src/xrpld/shamap/detail/SHAMapInnerNode.cpp#L238
+symbol makeFullInner src/xrpld/shamap/detail/SHAMapInnerNode.cpp#L132
+symbol makeCompressedInner src/xrpld/shamap/detail/SHAMapInnerNode.cpp#L166
+symbol inner invariants src/xrpld/shamap/detail/SHAMapInnerNode.cpp#L430
+symbol makeFromWire src/xrpld/shamap/detail/SHAMapTreeNode.cpp#L114
+symbol makeFromPrefix src/xrpld/shamap/detail/SHAMapTreeNode.cpp#L146
+symbol makeAccountState zero-key reject src/xrpld/shamap/detail/SHAMapTreeNode.cpp#L101
+symbol selectBranch src/xrpld/shamap/detail/SHAMapNodeID.cpp#L139
+symbol deserializeSHAMapNodeID src/xrpld/shamap/detail/SHAMapNodeID.cpp#L119
+symbol SHAMapNodeID depth clamp src/xrpld/shamap/detail/SHAMapNodeID.cpp#L67
+symbol addGiveItem split src/xrpld/shamap/detail/SHAMap.cpp#L804
+symbol delItem collapse src/xrpld/shamap/detail/SHAMap.cpp#L722
+symbol walkTowardsKey src/xrpld/shamap/detail/SHAMap.cpp#L132
+symbol getHash empty root src/xrpld/shamap/detail/SHAMap.cpp#L891
+symbol getMissingNodes impl src/xrpld/shamap/detail/SHAMapSync.cpp#L319
+symbol getNodeFat src/xrpld/shamap/detail/SHAMapSync.cpp#L435
+symbol addRootNode src/xrpld/shamap/detail/SHAMapSync.cpp#L536
+symbol addKnownNode src/xrpld/shamap/detail/SHAMapSync.cpp#L580
+symbol addKnownNode leaf position check src/xrpld/shamap/detail/SHAMapSync.cpp#L650
+symbol getProofPath impl src/xrpld/shamap/detail/SHAMapSync.cpp#L827
+symbol verifyProofPath impl src/xrpld/shamap/detail/SHAMapSync.cpp#L863
+symbol verifyProofPath length bound src/xrpld/shamap/detail/SHAMapSync.cpp#L868
+symbol SHAMapSyncFilter interface src/xrpld/shamap/SHAMapSyncFilter.h#L30
+symbol SHAMapType enum src/xrpld/shamap/SHAMapMissingNode.h#L34
+symbol ledger tx/state map construction src/xrpld/app/ledger/Ledger.cpp#L174
+symbol ledger root hashes from maps src/xrpld/app/ledger/Ledger.cpp#L363
+symbol inbound TMGetLedger request src/xrpld/app/ledger/detail/InboundLedger.cpp#L528
+symbol inbound receiveNode src/xrpld/app/ledger/detail/InboundLedger.cpp#L866
+symbol missingNodesFind = 256 src/xrpld/app/ledger/detail/InboundLedger.cpp#L62
+symbol populateFetchPack src/xrpld/app/ledger/detail/LedgerMaster.cpp#L2087
+symbol makeFetchPack src/xrpld/app/ledger/detail/LedgerMaster.cpp#L2120
+symbol fetch pack state cap 16384 src/xrpld/app/ledger/detail/LedgerMaster.cpp#L2222
+symbol proof path request handler src/xrpld/app/ledger/detail/LedgerReplayMsgHandler.cpp#L42
+symbol proof path response verify src/xrpld/app/ledger/detail/LedgerReplayMsgHandler.cpp#L172
+symbol AccountStateSF fetch-pack getNode src/xrpld/app/ledger/AccountStateSF.cpp#L39
+symbol peer processLedgerRequest src/xrpld/overlay/detail/PeerImp.cpp#L3444
+symbol peer getNodeFat serve src/xrpld/overlay/detail/PeerImp.cpp#L3551
+symbol softMaxReplyNodes src/xrpld/overlay/detail/Tuning.h#L39
+symbol hardMaxReplyNodes src/xrpld/overlay/detail/Tuning.h#L42
+symbol build/tear vector keys src/test/shamap/SHAMap_test.cpp#L231
+symbol build/tear vector roots src/test/shamap/SHAMap_test.cpp#L249
+symbol proof path test src/test/shamap/SHAMap_test.cpp#L335
+extract_inventory: 32 files, 61 symbols, 0 failures
+extract_inventory: ALL CHECKS PASSED
