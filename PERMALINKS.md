@@ -13,12 +13,12 @@ Pinned postfiatd commit: `0085a1ff885d6a446369cf73a4430f75af22be55`
 
 Pack repository (filled at publish time):
 - Repository: https://github.com/araupooo/postfiatd-shamap-integrity-proof
-- Pack commit: PACK_COMMIT_PLACEHOLDER
-- Report: https://github.com/araupooo/postfiatd-shamap-integrity-proof/blob/PACK_COMMIT_PLACEHOLDER/assessment-report.md
-- Inventory: https://github.com/araupooo/postfiatd-shamap-integrity-proof/blob/PACK_COMMIT_PLACEHOLDER/shamap-inventory.md
-- Claim index: https://github.com/araupooo/postfiatd-shamap-integrity-proof/blob/PACK_COMMIT_PLACEHOLDER/claim-evidence-index.md
-- Harness log (raw): https://raw.githubusercontent.com/araupooo/postfiatd-shamap-integrity-proof/PACK_COMMIT_PLACEHOLDER/scripts/outputs/shamap_harness.log
-- Extractor log (raw): https://raw.githubusercontent.com/araupooo/postfiatd-shamap-integrity-proof/PACK_COMMIT_PLACEHOLDER/scripts/outputs/extract_inventory.log
-- Digest manifest (raw): https://raw.githubusercontent.com/araupooo/postfiatd-shamap-integrity-proof/PACK_COMMIT_PLACEHOLDER/scripts/outputs/SHA256SUMS
-- CI run: CI_RUN_PLACEHOLDER
+- Pack commit: e23f2a493f39f242b99464ebe944d1e42c4893fc
+- Report: https://github.com/araupooo/postfiatd-shamap-integrity-proof/blob/e23f2a493f39f242b99464ebe944d1e42c4893fc/assessment-report.md
+- Inventory: https://github.com/araupooo/postfiatd-shamap-integrity-proof/blob/e23f2a493f39f242b99464ebe944d1e42c4893fc/shamap-inventory.md
+- Claim index: https://github.com/araupooo/postfiatd-shamap-integrity-proof/blob/e23f2a493f39f242b99464ebe944d1e42c4893fc/claim-evidence-index.md
+- Harness log (raw): https://raw.githubusercontent.com/araupooo/postfiatd-shamap-integrity-proof/e23f2a493f39f242b99464ebe944d1e42c4893fc/scripts/outputs/shamap_harness.log
+- Extractor log (raw): https://raw.githubusercontent.com/araupooo/postfiatd-shamap-integrity-proof/e23f2a493f39f242b99464ebe944d1e42c4893fc/scripts/outputs/extract_inventory.log
+- Digest manifest (raw): https://raw.githubusercontent.com/araupooo/postfiatd-shamap-integrity-proof/e23f2a493f39f242b99464ebe944d1e42c4893fc/scripts/outputs/SHA256SUMS
+- CI run: https://github.com/araupooo/postfiatd-shamap-integrity-proof/actions/runs/49000185135
 - Landing page: https://araupooo.github.io/postfiatd-shamap-integrity-proof/
